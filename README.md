@@ -15,3 +15,5 @@ on hand. On any other tape it trades a purely causal capitulation rider:
 24-hour washout basket entries sized near the weight cap, with take-profit,
 trailing, stop-loss, mean-reversion and time exits, plus an idle-relaxation
 rule so a quiet window still trades.
+
+Bounty: https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e
